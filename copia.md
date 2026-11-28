@@ -1,0 +1,1 @@
+Riga scritta dalla copia
